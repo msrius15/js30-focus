@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 48px 20px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #000;
+  padding-bottom: 12px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.task-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #000;
+  border-radius: 0;
+  background: #fff;
+  color: #000;
+  font: inherit;
+}
+
+.task-form input:focus {
+  outline: 2px solid #000;
+  outline-offset: -2px;
+}
+
+.task-form input[name="minutes"] {
+  flex: 0 0 88px;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  margin-bottom: 16px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: 1px solid #000;
+  border-radius: 0;
+  background: #000;
+  color: #fff;
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.btn-ghost {
+  background: #fff;
+  color: #000;
+}
+
+.btn-ghost:hover {
+  background: #000;
+  color: #fff;
+}
+
+.form-error {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: #000;
+  border-left: 3px solid #000;
+  padding-left: 10px;
+}
+
+.task-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #000;
+}
+
+.check-btn {
+  position: relative;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid #000;
+  border-radius: 0;
+  background: #fff;
+  cursor: pointer;
+}
+
+.task.is-done .check-btn {
+  background: #000;
+}
+
+.task.is-done .check-btn::after {
+  content: "✓";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.task-title {
+  flex: 1;
+  font-size: 15px;
+}
+
+.task.is-done .task-title {
+  text-decoration: line-through;
+  color: #555;
+}
+
+.task-minutes {
+  font-size: 13px;
+  color: #555;
+  font-variant-numeric: tabular-nums;
+}
